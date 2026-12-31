@@ -77,6 +77,7 @@ A curated list of OpenTelemetry tools, guides, and resources.
 - [OpenTelemetry Metrics [with examples]](https://uptrace.dev/opentelemetry/metrics) — examples of metrics collection
 - [OpenTelemetry Java Guide](https://opentelemetry.io/docs/languages/java/) — Java-specific instrumentation
 - [OpenTelemetry Python Guide](https://opentelemetry.io/docs/languages/python/) — Python instrumentation
+- [OpenTelemetry GenAI span processing in Node.js](https://github.com/neomundi-io/neomundi-integrations/tree/main/integrations/otel-node) — Shows how to sample GenAI spans from a Node.js application and inspect the persisted measurements.
 
 ---
 
